@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="validbound-ascii-dark.svg" alt="ValidBound ASCII logo" width="100%" />
+  <img src="validbound-ascii-typing.gif" alt="ValidBound ASCII logo typing animation" width="100%" />
 </p>
 
 ### Anna McClure, Ph.D.
