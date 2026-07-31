@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="validbound-ascii-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="validbound-ascii-light.svg" />
-  <img alt="ValidBound ASCII logo" src="validbound-ascii-dark.svg" width="100%" />
-</picture>
+<p align="left">
+  <img src="validbound-ascii-dark.svg" alt="ValidBound ASCII logo" width="100%" />
+</p>
 
 ### Anna McClure, Ph.D.
 Founder and speaking coach at **ValidBound LLC** · Creator of **SpeechGradebook**
